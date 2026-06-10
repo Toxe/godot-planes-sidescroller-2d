@@ -5,7 +5,13 @@
 [ext_resource type="Texture2D" uid="uid://ci381k46xqjlv" path="res://assets/images/sprite_sheet.png" id="4_7r4gi"]
 [ext_resource type="Texture2D" uid="uid://c6hifx3noa6ws" path="res://assets/images/clouds.webp" id="5_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://omj5eh77h28e" path="res://scenes/label_3d.tscn" id="6_4mrxx"]
+[ext_resource type="Texture2D" uid="uid://ce8m4vsbmcs7j" path="res://assets/tiles/tile_0089.png" id="6_i7141"]
 [ext_resource type="Script" uid="uid://xfm103us1rrk" path="res://scenes/plane_sprite.gd" id="7_i7141"]
+[ext_resource type="Texture2D" uid="uid://b5ykksen5y88" path="res://assets/tiles/tile_0040.png" id="7_q5onr"]
+[ext_resource type="Texture2D" uid="uid://dch2j5e3xy3o0" path="res://assets/tiles/tile_0047.png" id="8_jhx03"]
+[ext_resource type="Texture2D" uid="uid://bocdbk57wdpg4" path="res://assets/tiles/tile_0046.png" id="9_o8fc1"]
+[ext_resource type="Texture2D" uid="uid://ddmwevfpbds2n" path="res://assets/tiles/tile_0041.png" id="10_xo05s"]
+[ext_resource type="Texture2D" uid="uid://kvfk8jxrdt6v" path="res://assets/tiles/tile_0043.png" id="11_dss4m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sgp6g"]
 sky_top_color = Color(0.32061622, 0.527078, 1, 1)
@@ -82,105 +88,131 @@ size = Vector3(1442.2421, 1.642334, 249.27495)
 material = SubResource("StandardMaterial3D_0wfyh")
 metadata/_edit_lock_ = true
 
-[node name="CSGBox3D" type="CSGBox3D" parent="Ground" unique_id=2074514733]
-transform = Transform3D(0.9612617, 0, 0.27563736, 0, 1, 0, -0.27563736, 0, 0.9612617, -19.660349, 2.3702803, 65.6402)
-size = Vector3(7.835327, 3.162561, 4.275879)
+[node name="Sprite3D" type="Sprite3D" parent="Ground" unique_id=466878548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.377206, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D6" type="CSGBox3D" parent="Ground" unique_id=674984824]
-transform = Transform3D(0.9945219, 0, -0.104528464, 0, 1, 0, 0.104528464, 0, 0.9945219, -16.581717, 3.7768698, 39.745052)
-size = Vector3(14.487274, 5.9763002, 8.664307)
+[node name="Sprite3D14" type="Sprite3D" parent="Ground" unique_id=1601270265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4031055, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D8" type="CSGBox3D" parent="Ground" unique_id=579190347]
-transform = Transform3D(0.37136784, 0, 0.9284858, 0, 1, 0, -0.9284858, 0, 0.37136784, -30.364277, 0.57099915, -27.507477)
-size = Vector3(16.858017, 0.52532506, 264.46106)
+[node name="Sprite3D15" type="Sprite3D" parent="Ground" unique_id=2098473201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.265773, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D23" type="CSGBox3D" parent="Ground" unique_id=903608716]
-transform = Transform3D(0.37136784, 0, 0.9284858, 0, 1, 0, -0.9284858, 0, 0.37136784, -124.84406, 0.57099915, -42.768456)
-size = Vector3(25.986565, 0.52532506, 7.4678345)
+[node name="Sprite3D16" type="Sprite3D" parent="Ground" unique_id=1221313065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.200474, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D25" type="CSGBox3D" parent="Ground" unique_id=1803952986]
-transform = Transform3D(0.37136784, 0, 0.9284858, 0, 1, 0, -0.9284858, 0, 0.37136784, 62.31518, 0.57099915, 32.214928)
-size = Vector3(25.759026, 0.52532506, 7.4678345)
+[node name="Sprite3D17" type="Sprite3D" parent="Ground" unique_id=1120908730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.397835, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D24" type="CSGBox3D" parent="Ground" unique_id=1621076491]
-transform = Transform3D(-0.92848575, 0, 0.3713679, 0, 1, 0, -0.3713679, 0, -0.92848575, -34.70785, 0.57099915, 3.265335)
-size = Vector3(194.3067, 0.52532506, 7.4678345)
+[node name="Sprite3D18" type="Sprite3D" parent="Ground" unique_id=1096320517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.917885, 4.8748627, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("6_i7141")
 
-[node name="CSGBox3D7" type="CSGBox3D" parent="Ground" unique_id=1011311259]
-transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -37.559685, 3.0870638, 42.609245)
-size = Vector3(14.487274, 4.5964265, 14.76001)
+[node name="Sprite3D2" type="Sprite3D" parent="Ground" unique_id=1551544531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.666719, 4.8351345, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("7_q5onr")
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="Ground" unique_id=1727880951]
-transform = Transform3D(-0.35836795, 0, 0.93358046, 0, 1, 0, -0.93358046, 0, -0.35836795, -34.84356, 2.37, 60.625736)
-size = Vector3(7.835327, 3.162561, 4.275879)
+[node name="Sprite3D4" type="Sprite3D" parent="Ground" unique_id=1217272848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.718, 4.835, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("7_q5onr")
 
-[node name="CSGBox3D9" type="CSGBox3D" parent="Ground" unique_id=392846203]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -71.23589, 2.037612, 6.574196)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D5" type="Sprite3D" parent="Ground" unique_id=543222388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.718, 7.894, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("8_jhx03")
 
-[node name="CSGBox3D12" type="CSGBox3D" parent="Ground" unique_id=1467306256]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -74.664955, 2.037612, 8.5892105)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D6" type="Sprite3D" parent="Ground" unique_id=1414027580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.99733, 4.835, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("7_q5onr")
 
-[node name="CSGBox3D13" type="CSGBox3D" parent="Ground" unique_id=2064549853]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -64.44847, 2.037612, 3.0390778)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D7" type="Sprite3D" parent="Ground" unique_id=155448763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.99733, 7.894, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("8_jhx03")
 
-[node name="CSGBox3D11" type="CSGBox3D" parent="Ground" unique_id=1490330853]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -67.80059, 2.038, 4.7290955)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D8" type="Sprite3D" parent="Ground" unique_id=1909464348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.378845, 4.835, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("7_q5onr")
 
-[node name="CSGBox3D15" type="CSGBox3D" parent="Ground" unique_id=299582045]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -67.17908, 2.037612, 12.135956)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D9" type="Sprite3D" parent="Ground" unique_id=1521385942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.378845, 7.894, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("8_jhx03")
 
-[node name="CSGBox3D16" type="CSGBox3D" parent="Ground" unique_id=1146910205]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -70.60814, 2.037612, 14.15097)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D3" type="Sprite3D" parent="Ground" unique_id=1166787615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.667, 7.457, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("9_o8fc1")
 
-[node name="CSGBox3D17" type="CSGBox3D" parent="Ground" unique_id=1728144424]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -60.391655, 2.037612, 8.600838)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D10" type="Sprite3D" parent="Ground" unique_id=168599978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.261942, 4.8351345, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("10_xo05s")
 
-[node name="CSGBox3D18" type="CSGBox3D" parent="Ground" unique_id=1480260566]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -63.743774, 2.038, 10.290855)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D11" type="Sprite3D" parent="Ground" unique_id=1617258134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.261662, 7.457, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("11_dss4m")
 
-[node name="CSGBox3D19" type="CSGBox3D" parent="Ground" unique_id=1445457092]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -64.69264, 2.037612, 18.679207)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
+[node name="Sprite3D12" type="Sprite3D" parent="Ground" unique_id=523573156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.894, 4.8351345, 0)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("10_xo05s")
 
-[node name="CSGBox3D20" type="CSGBox3D" parent="Ground" unique_id=1665493822]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -68.121704, 2.037612, 20.694221)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
-
-[node name="CSGBox3D21" type="CSGBox3D" parent="Ground" unique_id=169058660]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -57.90522, 2.037612, 15.144089)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
-
-[node name="CSGBox3D22" type="CSGBox3D" parent="Ground" unique_id=612006085]
-transform = Transform3D(-0.4383711, 0, 0.898794, 0, 1, 0, -0.898794, 0, -0.4383711, -61.25734, 2.038, 16.834106)
-size = Vector3(4.586609, 2.4977844, 2.5635986)
-
-[node name="CSGBox3D10" type="CSGBox3D" parent="Ground" unique_id=312969598]
-transform = Transform3D(-0.94264144, 0, -0.3338069, 0, 1, 0, 0.3338069, 0, -0.94264144, -83.56414, 3.2360983, 14.839119)
-size = Vector3(7.835327, 4.8947573, 15.991333)
-
-[node name="CSGBox3D14" type="CSGBox3D" parent="Ground" unique_id=230460616]
-transform = Transform3D(-0.94264144, 0, -0.3338069, 0, 1, 0, 0.3338069, 0, -0.94264144, -97.317566, 2.520771, 21.97757)
-size = Vector3(12.33194, 3.4641023, 8.114807)
-
-[node name="CSGBox3D3" type="CSGBox3D" parent="Ground" unique_id=212664533]
-transform = Transform3D(0.58070296, 0, -0.8141155, 0, 1, 0, 0.8141155, 0, 0.58070296, -2.4240532, 2.37, 57.030514)
-size = Vector3(7.835327, 3.162561, 4.275879)
-
-[node name="CSGBox3D4" type="CSGBox3D" parent="Ground" unique_id=1218035491]
-transform = Transform3D(0.9809552, 0, -0.19423436, 0, 1, 0, 0.19423436, 0, 0.9809552, 36.987137, 4.049244, 74.71586)
-size = Vector3(4.547142, 6.521048, 4.6795235)
-
-[node name="CSGBox3D5" type="CSGBox3D" parent="Ground" unique_id=817140286]
-transform = Transform3D(0.94832367, 0, 0.31730464, 0, 1, 0, -0.31730464, 0, 0.94832367, 25.6568, 2.37, 64.04126)
-size = Vector3(10.051117, 3.162561, 7.3907166)
+[node name="Sprite3D13" type="Sprite3D" parent="Ground" unique_id=1118713080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.893719, 7.457, 1)
+pixel_size = 0.3
+billboard = 1
+texture_filter = 0
+texture = ExtResource("11_dss4m")
 
 [node name="Perspective" type="Node3D" parent="." unique_id=1916197211]
 
@@ -247,62 +279,62 @@ texture = ExtResource("5_7r4gi")
 [node name="Orthographic" type="Node3D" parent="." unique_id=649776072]
 
 [node name="Camera3D_Orthographic" type="Camera3D" parent="Orthographic" unique_id=1255932163]
-transform = Transform3D(1, 0, 0, 0, 0.99254614, 0.12186935, 0, -0.12186935, 0.99254614, -19.198, 20.833, 6.957)
+transform = Transform3D(1, 0, 0, 0, 0.9998477, 0.017452406, 0, -0.017452406, 0.9998477, -19.198, 19.833, 47.507)
 keep_aspect = 0
 projection = 1
 size = 130.0
 
 [node name="Sprite3D" type="Sprite3D" parent="Orthographic" unique_id=1392688348]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.435934, -76.02793, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.435934, 30.962883, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D2" type="Sprite3D" parent="Orthographic" unique_id=1670643678]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.197018, -73.49776, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.197018, 33.493057, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D3" type="Sprite3D" parent="Orthographic" unique_id=2034135293]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.016834, -73.49776, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.016834, 33.493057, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D4" type="Sprite3D" parent="Orthographic" unique_id=1085871295]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.024826, -79.37921, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.024826, 27.611603, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D5" type="Sprite3D" parent="Orthographic" unique_id=291049406]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.210342, -74.323166, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.210342, 32.66765, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D6" type="Sprite3D" parent="Orthographic" unique_id=130347269]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.673355, -76.788895, -1027.3369)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.673355, 30.20192, -1027.3369)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D7" type="Sprite3D" parent="Orthographic" unique_id=1006493792]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.613388, -77.71994, -1027.3369)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.613388, 29.270874, -1027.3369)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D8" type="Sprite3D" parent="Orthographic" unique_id=1492443810]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.62129, -74.24797, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.62129, 32.742844, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D9" type="Sprite3D" parent="Orthographic" unique_id=502467627]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.755993, -77.90918, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.755993, 29.081635, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D10" type="Sprite3D" parent="Orthographic" unique_id=1064810241]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.735676, -75.573715, -1027.3367)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.735676, 31.417099, -1027.3367)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
 
 [node name="Sprite3D11" type="Sprite3D" parent="Orthographic" unique_id=1886944929]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.85079, -74.21599, -1027.3368)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.85079, 32.774826, -1027.3368)
 pixel_size = 0.0195
 texture = ExtResource("5_7r4gi")
