@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://omj5eh77h28e"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_d4375"]
+viewport_path = NodePath("SubViewport")
+
+[node name="Label3D" type="Sprite3D" unique_id=1304565883]
+billboard = 1
+texture = SubResource("ViewportTexture_d4375")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1638394669]
+size = Vector2i(512, 256)
+
+[node name="Label" type="Label" parent="SubViewport" unique_id=147655739]
+offset_right = 42.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+text = "Label"
