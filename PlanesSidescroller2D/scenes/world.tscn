@@ -219,7 +219,6 @@ texture = ExtResource("11_dss4m")
 [node name="Camera3D_Perspective" type="Camera3D" parent="Perspective" unique_id=1475188407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.303298, 10.276089, 45.73269)
 keep_aspect = 0
-current = true
 
 [node name="Sprite3D" type="Sprite3D" parent="Perspective" unique_id=1388300441]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 352.87158, -1027.3368)
@@ -282,6 +281,7 @@ texture = ExtResource("5_7r4gi")
 transform = Transform3D(1, 0, 0, 0, 0.9998477, 0.017452406, 0, -0.017452406, 0.9998477, -19.198, 19.833, 47.507)
 keep_aspect = 0
 projection = 1
+current = true
 size = 130.0
 
 [node name="Sprite3D" type="Sprite3D" parent="Orthographic" unique_id=1392688348]
